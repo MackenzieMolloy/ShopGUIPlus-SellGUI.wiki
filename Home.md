@@ -1,1 +1,1 @@
-Welcome to the ShopGUIPlus-SellGUI wiki!
+![](https://i.imgur.com/Z8h5UKa.png)
