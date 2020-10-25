@@ -2,4 +2,4 @@
 
 An addon for [ShopGUIPlus](https://www.spigotmc.org/resources/shopgui-1-7-1-16.6515/) that enables players to easily sell items in seconds, without having to go searching through the shops for them.
 
-![](https://i.imgur.com/u2IFwlB.png)
+![](https://i.imgur.com/u2IFwlB.png)![](https://i.imgur.com/mXnsSK9.png)
