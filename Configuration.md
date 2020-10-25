@@ -4,4 +4,43 @@ An addon for [ShopGUIPlus](https://www.spigotmc.org/resources/shopgui-1-7-1-16.6
 
 ## Configuration
 
-### Default Config
+Default Config:
+`#
+#     ____  _____ _     _     ____ _   _ ___
+#    / ___|| ____| |   | |   / ___| | | |_ _|
+#    \___ \|  _| | |   | |  | |  _| | | || |
+#     ___) | |___| |___| |__| |_| | |_| || |
+#    |____/|_____|_____|_____\____|\___/|___|
+#         ( By Mackenzie Molloy#1821 )
+
+#
+# Permissions:
+#   - sellgui.use | Access to /sellgui (opens the sellgui)
+#   - sellgui.reload | Access to /sellgui reload (reloads configuration)
+#   - sellgui.debug | Access to /sellgui dump (dumps server information to a paste)
+#
+
+options:
+  #
+  # 0 - None
+  # 1 - Hover message (Adds "receipt_text" to the end of the message)
+  #
+  receipt_type: 1
+messages:
+  no_permission: "&cYou do not have permission"
+  reloaded_config: "&c[SellGUI] Reloaded configuration files."
+  no_items_sold: "&aShop > &fYou didn't have anything sellable."
+  #
+  # {list} - returns a list of sold items
+  # {earning} - returns the total amount matde
+  #
+  items_sold: "&aShop > &fYou sold &a{list}&f for &a{earning}&f."
+  receipt_text: "&7(RECEIPT)"
+  receipt_title: "&f&nReceipt for sell\n\n"
+  #
+  # {amount} - returns amount of item
+  # {item} - returns item name
+  # {price} - returns the selling price of the item
+  #
+  receipt_item_layout: "&a{amount} x {item} &ffor &a{price}"
+`
