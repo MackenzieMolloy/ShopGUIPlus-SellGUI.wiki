@@ -4,7 +4,7 @@ An addon for [ShopGUIPlus](https://www.spigotmc.org/resources/shopgui-1-7-1-16.6
 
 ![](https://i.imgur.com/u2IFwlB.png)![](https://i.imgur.com/mXnsSK9.png)![](https://i.imgur.com/SK5ulCR.png)
 
-## Articles
+## Information
 - [Installation](https://github.com/MackenzieMolloy/ShopGUIPlus-SellGUI/wiki/Installation)
 - [Configuration](https://github.com/MackenzieMolloy/ShopGUIPlus-SellGUI/wiki/Configuration)
 - [Getting Support](https://github.com/MackenzieMolloy/ShopGUIPlus-SellGUI/wiki/Getting-Support)
