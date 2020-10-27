@@ -4,7 +4,7 @@ An addon for [ShopGUIPlus](https://www.spigotmc.org/resources/shopgui-1-7-1-16.6
 
 # Installation Guide
 
-- Download the plugin found here
+- Download the plugin found [here](https://www.spigotmc.org/resources/shopguiplus-sellgui.85170/)
 - Upload the plugin to your plugins folder
 - Restart your server
 
