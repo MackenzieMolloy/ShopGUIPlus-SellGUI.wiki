@@ -4,5 +4,5 @@ An addon for [ShopGUIPlus](https://www.spigotmc.org/resources/shopgui-1-7-1-16.6
 
 ## Configuration
 
-The default configuration is generated on startup, but it can also be found [here](https://paste.helpch.at/imokihonom.shell).
+The default configuration is generated on startup, but it can also be found [here](https://paste.helpch.at/afucocenom.shell).
 
