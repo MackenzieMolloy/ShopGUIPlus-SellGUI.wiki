@@ -8,4 +8,4 @@ An addon for [ShopGUIPlus](https://www.spigotmc.org/resources/shopgui-1-7-1-16.6
 - Upload the plugin to your plugins folder
 - Restart your server
 
-## Tested server versions: 1.8.x, 1.12.x, 1.16.x
+## Tested server versions: 1.8.x, 1.12.x, 1.16.x, 1.19.x
